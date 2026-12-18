@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dian · Marketing Brawijaya Istana Oleh-Oleh Kota Wisata Batu</title>
+<meta name="description" content="Partner rombongan wisata di Kota Batu: transit nyaman 60+ kamar mandi, parkir bus luas, oleh-oleh khas Batu & Malang, catering prasmanan & nasi box, tiket wisata diskon, hotel & villa, petik apel. Hubungi Dian 0813-3330-0656.">
+<meta property="og:title" content="Brawijaya Istana Oleh-Oleh · Marketing Dian">
+<meta property="og:description" content="Transit rombongan, oleh-oleh, catering, tiket wisata diskon di Kota Batu. Reservasi via WhatsApp.">
+<meta property="og:image" content="https://brawijayaoleholeh.com/assets/img/slide/Welcome.jpg">
+<meta name="theme-color" content="#1d3a8a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#1d3a8a;--navy-d:#132a66;--red:#d62828;--red-d:#b01e1e;--gold:#e0a82e;
+  --ink:#1b2333;--muted:#5d6678;--bg:#f6f8fc;--card:#fff;--line:#e4e8f0;
+  --wa:#25d366;--r:18px;--sh:0 10px 30px rgba(19,42,102,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1150px,92%);margin:auto}
+section{padding:80px 0}
+.tag{display:inline-flex;align-items:center;gap:8px;background:#fff1f1;color:var(--red);font-weight:600;font-size:.8rem;padding:6px 14px;border-radius:99px;margin-bottom:14px}
+.tag::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--red)}
+h2.t{font-size:clamp(1.6rem,3.6vw,2.4rem);line-height:1.25;font-weight:800;color:var(--navy-d);margin-bottom:12px}
+p.s{color:var(--muted);max-width:640px}
+.center{text-align:center}.center p.s{margin:auto}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;padding:13px 24px;border-radius:99px;transition:.25s;border:0;cursor:pointer;font-family:inherit;font-size:.95rem}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 8px 20px rgba(214,40,40,.3)}
+.btn-red:hover{background:var(--red-d);transform:translateY(-2px)}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 8px 20px rgba(37,211,102,.3)}
+.btn-wa:hover{transform:translateY(-2px);filter:brightness(.95)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.25)}
+svg.i{width:20px;height:20px;fill:currentColor;flex:none}
+
+/* NAV */
+nav{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);box-shadow:0 2px 14px rgba(0,0,0,.06)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand .av{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--navy),var(--red));color:#fff;display:grid;place-items:center;font-weight:800;border:2px solid var(--gold)}
+.brand b{display:block;color:var(--navy-d);font-size:1rem;line-height:1.1}
+.brand small{color:var(--red);font-size:.72rem;font-weight:500}
+.menu{display:flex;gap:22px;align-items:center;font-size:.9rem;font-weight:500}
+.menu a:not(.btn):hover{color:var(--red)}
+.menu .btn{padding:10px 20px}
+.burger{display:none;background:none;border:0;cursor:pointer;width:42px;height:42px}
+.burger span{display:block;height:3px;background:var(--navy);margin:6px 8px;border-radius:3px;transition:.3s}
+
+/* HERO */
+header{position:relative;min-height:100vh;display:flex;align-items:center;padding:110px 0 70px;color:#fff;
+  background:linear-gradient(120deg,rgba(19,42,102,.94) 0%,rgba(29,58,138,.82) 55%,rgba(214,40,40,.55) 100%),url('https://brawijayaoleholeh.com/assets/img/slide/Welcome.jpg') center/cover}
+.hero{display:grid;grid-template-columns:1.25fr .85fr;gap:50px;align-items:center}
+.pill{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:7px 16px;border-radius:99px;font-size:.8rem;margin-bottom:20px}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--gold);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.3}}
+header h1{font-size:clamp(2.1rem,5.4vw,3.6rem);line-height:1.12;font-weight:800;margin-bottom:16px}
+header h1 em{font-style:normal;color:var(--gold)}
+.rot{display:inline-block;background:var(--red);padding:4px 16px;border-radius:10px;font-weight:700;font-size:clamp(1.1rem,2.6vw,1.6rem);margin-bottom:20px;min-height:1.6em}
+.rot::after{content:"|";animation:pulse 1s infinite;margin-left:2px}
+header p.lead{opacity:.92;max-width:560px;margin-bottom:28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.stats{display:flex;gap:28px;margin-top:36px;flex-wrap:wrap}
+.stats b{display:block;font-size:1.6rem;color:var(--gold)}
+.stats span{font-size:.8rem;opacity:.85}
+.pcard{background:#fff;color:var(--ink);border-radius:24px;padding:30px 26px;text-align:center;box-shadow:0 25px 60px rgba(0,0,0,.3);animation:float 5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+.pcard .big{width:120px;height:120px;border-radius:50%;margin:0 auto 14px;background:linear-gradient(135deg,var(--navy),var(--red));display:grid;place-items:center;color:#fff;font-size:2.6rem;font-weight:800;border:5px solid #fff;box-shadow:0 0 0 4px var(--gold)}
+.pcard h3{color:var(--navy-d);font-size:1.3rem}
+.pcard .role{color:var(--muted);font-size:.85rem;margin-bottom:16px}
+.pcard img.logo{height:46px;width:auto;margin:0 auto 16px}
+.pcard ul{list-style:none;text-align:left;font-size:.86rem;margin-bottom:18px;display:grid;gap:7px}
+.pcard li{display:flex;gap:8px}.pcard li::before{content:"✓";color:var(--wa);font-weight:800}
+.pcard .btn{width:100%;justify-content:center}
+
+/* TENTANG */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.stack{position:relative}
+.stack img{border-radius:var(--r);box-shadow:var(--sh)}
+.stack img:nth-child(2){position:absolute;width:55%;right:-18px;bottom:-30px;border:6px solid #fff}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}
+.feat div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;font-size:.88rem}
+.feat b{display:block;color:var(--navy-d)}
+
+/* LAYANAN */
+#layanan{background:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px;margin-top:40px}
+.svc{background:var(--bg);border:1px solid var(--line);border-radius:var(--r);padding:26px;cursor:pointer;transition:.3s;position:relative;overflow:hidden}
+.svc:hover{transform:translateY(-6px);box-shadow:var(--sh);border-color:transparent;background:#fff}
+.svc .ic{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;font-size:1.7rem;background:linear-gradient(135deg,#eaf0ff,#fff1f1);margin-bottom:14px}
+.svc h3{color:var(--navy-d);font-size:1.1rem;margin-bottom:6px}
+.svc p{color:var(--muted);font-size:.88rem;margin-bottom:14px}
+.svc span{color:var(--red);font-weight:600;font-size:.85rem}
+
+/* TRANSIT */
+.transit{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.transit img{border-radius:var(--r);box-shadow:var(--sh);width:100%;aspect-ratio:3/2;object-fit:cover}
+.list{display:grid;gap:12px;margin:22px 0 26px}
+.list div{display:flex;gap:14px;align-items:flex-start;background:#fff;border-radius:14px;padding:14px 16px;border:1px solid var(--line)}
+.list div b{color:var(--navy-d)}
+.list .n{font-size:1.4rem}
+
+/* PRODUK */
+#produk{background:linear-gradient(180deg,#fff,var(--bg))}
+.prod{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;margin-top:40px}
+.pi{background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);transition:.3s}
+.pi:hover{transform:translateY(-6px)}
+.pi img{width:100%;aspect-ratio:1;object-fit:cover}
+.pi div{padding:14px 16px}
+.pi b{color:var(--navy-d);display:block}
+.pi small{color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:30px}
+.chips span{background:#fff;border:1px solid var(--line);padding:8px 16px;border-radius:99px;font-size:.85rem;font-weight:500}
+
+/* PAKET */
+#paket{background:var(--navy-d);color:#fff}
+#paket h2.t{color:#fff}#paket p.s{color:rgba(255,255,255,.8)}
+#paket .tag{background:rgba(255,255,255,.12);color:var(--gold)}#paket .tag::before{background:var(--gold)}
+.pk{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;margin-top:40px}
+.pk>div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:var(--r);padding:26px;transition:.3s}
+.pk>div:hover{background:rgba(255,255,255,.12);transform:translateY(-5px)}
+.pk h3{color:var(--gold);margin-bottom:8px}
+.pk ul{list-style:none;font-size:.9rem;display:grid;gap:6px;margin-bottom:18px;opacity:.92}
+.pk li::before{content:"• ";color:var(--gold)}
+.pk .btn{width:100%;justify-content:center}
+
+/* AGENT */
+.agent{background:linear-gradient(135deg,var(--red),#e85d3a);color:#fff;border-radius:26px;padding:46px;display:grid;grid-template-columns:1.3fr .7fr;gap:30px;align-items:center;box-shadow:0 20px 50px rgba(214,40,40,.3)}
+.agent h2{font-size:clamp(1.5rem,3.4vw,2.2rem);line-height:1.25;margin-bottom:12px}
+.agent ul{list-style:none;display:grid;gap:8px;margin-top:16px}
+.agent li::before{content:"✓ ";font-weight:800}
+.agent .box{background:#fff;color:var(--ink);border-radius:20px;padding:24px;text-align:center}
+.agent .box b{font-size:1.1rem;color:var(--navy-d);display:block;margin-bottom:6px}
+.agent .box p{font-size:.85rem;color:var(--muted);margin-bottom:16px}
+
+/* GALERI */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:200px;gap:14px;margin-top:40px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:14px;cursor:zoom-in;transition:.3s}
+.gal img:hover{filter:brightness(1.08);transform:scale(1.02)}
+.gal .w{grid-column:span 2}.gal .h{grid-row:span 2}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;place-items:center;z-index:100;padding:20px}
+.lb.on{display:grid}.lb img{max-height:88vh;border-radius:12px}
+
+/* RESERVASI */
+#reservasi{background:#fff}
+.res{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}
+.steps{display:grid;gap:14px;margin-top:24px}
+.steps div{display:flex;gap:14px;align-items:center}
+.steps b{width:38px;height:38px;flex:none;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center}
+form{background:var(--bg);border:1px solid var(--line);border-radius:22px;padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form label{font-size:.8rem;font-weight:600;color:var(--navy-d);display:grid;gap:6px}
+form .full{grid-column:1/-1}
+input,select,textarea{font-family:inherit;font-size:.92rem;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--navy);border-color:transparent}
+form .btn{justify-content:center}
+
+/* LOKASI */
+.loc{display:grid;grid-template-columns:.9fr 1.1fr;gap:30px;align-items:stretch;margin-top:40px}
+.info{background:#fff;border-radius:var(--r);padding:28px;box-shadow:var(--sh);display:grid;gap:16px;align-content:start}
+.info div{display:flex;gap:12px}
+.info .ic{font-size:1.3rem}
+.info b{display:block;color:var(--navy-d)}
+.info small{color:var(--muted)}
+.map{border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);min-height:360px}
+.map iframe{width:100%;height:100%;min-height:360px;border:0}
+
+footer{background:#0e1d47;color:rgba(255,255,255,.8);padding:40px 0 90px;font-size:.88rem}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer b{color:#fff}
+.soc{display:flex;gap:10px}
+.soc a{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.1);display:grid;place-items:center;transition:.25s}
+.soc a:hover{background:var(--red)}
+
+.fab{position:fixed;right:20px;bottom:20px;z-index:60;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;color:#fff;box-shadow:0 10px 25px rgba(37,211,102,.45);animation:ring 2.4s infinite}
+.fab svg{width:32px;height:32px;fill:#fff}
+@keyframes ring{0%,100%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}50%{box-shadow:0 0 0 14px rgba(37,211,102,0)}}
+
+.rv{opacity:0;transform:translateY(30px);transition:.7s ease}
+.rv.in{opacity:1;transform:none}
+
+@media(max-width:900px){
+  .menu{position:fixed;top:70px;left:0;right:0;background:#fff;flex-direction:column;padding:20px;gap:16px;box-shadow:0 10px 20px rgba(0,0,0,.08);transform:translateY(-130%);transition:.35s}
+  .menu.on{transform:none}
+  .burger{display:block}
+  .hero,.about,.transit,.res,.loc,.agent{grid-template-columns:1fr}
+  .pcard{max-width:380px;margin:auto}
+  .stack img:nth-child(2){right:0}
+  .gal{grid-template-columns:1fr 1fr;grid-auto-rows:150px}
+  .agent{padding:30px 24px}
+  section{padding:64px 0}
+}
+@media(max-width:560px){
+  form{grid-template-columns:1fr;padding:20px}
+  .feat{grid-template-columns:1fr}
+  .stats{gap:18px}
+  .brand small{display:none}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#home" class="brand"><div class="av">D</div><div><b>Dian Rahmawati</b><small>Marketing Brawijaya Istana Oleh-Oleh</small></div></a>
+    <div class="menu" id="menu">
+      <a href="#tentang">Tentang</a>
+      <a href="#layanan">Layanan</a>
+      <a href="#transit">Transit</a>
+      <a href="#produk">Oleh-Oleh</a>
+      <a href="#paket">Paket</a>
+      <a href="#galeri">Galeri</a>
+      <a href="#lokasi">Lokasi</a>
+      <a href="#reservasi" class="btn btn-red">Reservasi</a>
+    </div>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header id="home">
+  <div class="wrap hero">
+    <div>
+      <div class="pill"><i></i> Brawijaya Istana Oleh-Oleh · Jl. Diponegoro 86 Kota Wisata Batu</div>
+      <h1>Tempat Transit &amp; Belanja <em>Rombongan</em> Anda di Kota Batu</h1>
+      <div class="rot" id="rot">Oleh-Oleh Khas Batu</div>
+      <p class="lead">Halo, saya <b>Dian</b>, marketing Brawijaya Istana Oleh-Oleh. Saya bantu Bapak/Ibu, tour leader dan biro travel mengatur transit rombongan, belanja oleh-oleh, makan prasmanan, tiket wisata diskon, sampai hotel &amp; villa di Kota Batu. Cukup satu kontak, semua beres.</p>
+      <div class="cta">
+        <a class="btn btn-wa" href="https://wa.me/6281333300656?text=Halo%20Mbak%20Dian%2C%20saya%20mau%20tanya%20untuk%20rombongan%20ke%20Brawijaya%20Oleh-Oleh" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Chat Dian di WhatsApp</a>
+        <a class="btn btn-ghost" href="#layanan">Lihat Layanan</a>
+      </div>
+      <div class="stats">
+        <div><b>60+</b><span>Kamar mandi bersih</span></div>
+        <div><b>07–21</b><span>Buka setiap hari (WIB)</span></div>
+        <div><b>Bus</b><span>Parkir luas &amp; aman</span></div>
+      </div>
+    </div>
+    <div class="pcard">
+      <div class="big">D</div>
+      <h3>Dian Rahmawati</h3>
+      <div class="role">Marketing Brawijaya Istana Oleh-Oleh</div>
+      <img class="logo" src="https://brawijayaoleholeh.com/assets/img/logo.png" alt="Logo Brawijaya Istana Oleh-Oleh">
+      <ul>
+        <li>Transit rombongan bus &amp; elf</li>
+        <li>Catering prasmanan &amp; nasi box</li>
+        <li>Tiket wisata harga diskon</li>
+        <li>Hotel, villa &amp; petik apel</li>
+      </ul>
+      <a class="btn btn-red" href="#reservasi">Reservasi Sekarang</a>
+    </div>
+  </div>
+</header>
+
+<section id="tentang">
+  <div class="wrap about">
+    <div class="stack rv">
+      <img src="https://brawijayaoleholeh.com/assets/img/2.jpg" alt="Area belanja Brawijaya Istana Oleh-Oleh" loading="lazy">
+      <img src="https://brawijayaoleholeh.com/assets/img/slide/3.jpg" alt="Pia Brawijaya Istimewa" loading="lazy">
+    </div>
+    <div class="rv">
+      <span class="tag">Kenalan dengan Brawijaya</span>
+      <h2 class="t">Wisata Belanja Oleh-Oleh Khas Batu &amp; Malang</h2>
+      <p class="s">Brawijaya Istana Oleh-Oleh adalah pusat oleh-oleh di Jalan Diponegoro 86, Kota Wisata Batu. Di satu tempat rombongan bisa istirahat, ke kamar mandi, sholat, makan, lalu belanja camilan, souvenir, kaos dan batik untuk keluarga di rumah.</p>
+      <div class="feat">
+        <div><b>🍰 Camilan khas</b>Pia, pie susu, keripik buah &amp; tempe</div>
+        <div><b>👕 Kaos &amp; batik</b>Galeri batik dengan motif eksklusif</div>
+        <div><b>🕌 Dua mushola</b>Bersih dan nyaman untuk rombongan</div>
+        <div><b>🍽️ Resto luas</b>Muat rombongan besar sekaligus</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="layanan">
+  <div class="wrap">
+    <div class="center rv">
+      <span class="tag">Layanan Dian</span>
+      <h2 class="t">Klik Layanan, Isi Form, Kirim ke WA</h2>
+      <p class="s">Pilih layanan yang Anda butuhkan. Form reservasi akan terisi otomatis, lalu langsung terkirim ke WhatsApp Dian.</p>
+    </div>
+    <div class="grid">
+      <div class="svc rv" data-l="Transit Rombongan"><div class="ic">🚌</div><h3>Transit Rombongan</h3><p>Parkir bus luas, 60+ kamar mandi, dua mushola dan area istirahat yang nyaman.</p><span>Pilih layanan →</span></div>
+      <div class="svc rv" data-l="Belanja Oleh-Oleh"><div class="ic">🛍️</div><h3>Belanja Oleh-Oleh</h3><p>Camilan khas Batu &amp; Malang, souvenir, kaos dan batik dalam satu gedung.</p><span>Pilih layanan →</span></div>
+      <div class="svc rv" data-l="Makan Rombongan / Resto Brawijaya"><div class="ic">🍽️</div><h3>Resto Brawijaya</h3><p>Makan rombongan di resto luas, cocok untuk bus pariwisata dan acara kantor.</p><span>Pilih layanan →</span></div>
+      <div class="svc rv" data-l="DHA Catering (Prasmanan / Nasi Box)"><div class="ic">🍱</div><h3>DHA Catering</h3><p>Catering prasmanan dan nasi box untuk rombongan, acara, dan bekal perjalanan.</p><span>Pilih layanan →</span></div>
+      <div class="svc rv" data-l="Tiket Wisata Diskon"><div class="ic">🎟️</div><h3>Tiket Wisata Diskon</h3><p>Tiket objek wisata Kota Batu &amp; Malang dengan harga khusus rombongan.</p><span>Pilih layanan →</span></div>
+      <div class="svc rv" data-l="Hotel & Villa"><div class="ic">🏨</div><h3>Hotel &amp; Villa</h3><p>Bantu carikan hotel dan villa di Batu sesuai jumlah peserta dan budget.</p><span>Pilih layanan →</span></div>
+      <div class="svc rv" data-l="Wisata Petik Apel"><div class="ic">🍏</div><h3>Wisata Petik Apel</h3><p>Pengalaman petik apel langsung di kebun, favorit rombongan sekolah dan keluarga.</p><span>Pilih layanan →</span></div>
+      <div class="svc rv" data-l="Kerja Sama Biro Travel / Agent"><div class="ic">🤝</div><h3>Partner Biro Travel</h3><p>Kerja sama untuk biro travel, tour leader dan driver. Ada fee belanja menarik.</p><span>Pilih layanan →</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="transit">
+  <div class="wrap transit">
+    <div class="rv">
+      <span class="tag">Titik Transit Favorit</span>
+      <h2 class="t">Rombongan Turun, Istirahat, Belanja, Lanjut Wisata</h2>
+      <p class="s">Lokasi kami di jalur utama Jl. Diponegoro, dekat Alun-Alun Kota Batu dan objek wisata populer, jadi pas dijadikan titik singgah sebelum atau sesudah wisata.</p>
+      <div class="list">
+        <div><span class="n">🅿️</span><div><b>Parkir bus luas</b><br><small>Bus besar, medium, dan elf bisa masuk</small></div></div>
+        <div><span class="n">🚻</span><div><b>60+ kamar mandi bersih</b><br><small>Antre singkat walau rombongan banyak</small></div></div>
+        <div><span class="n">🕌</span><div><b>Dua mushola</b><br><small>Nyaman untuk sholat berjamaah</small></div></div>
+        <div><span class="n">⏰</span><div><b>Buka setiap hari 07.00–21.00 WIB</b><br><small>Konfirmasi dulu ke Dian agar disambut</small></div></div>
+      </div>
+      <a class="btn btn-red" href="#reservasi" data-pick="Transit Rombongan">Booking Transit</a>
+    </div>
+    <img class="rv" src="https://brawijayaoleholeh.com/assets/img/4.jpg" alt="Parkir bus rombongan di Brawijaya Istana Oleh-Oleh" loading="lazy">
+  </div>
+</section>
+
+<section id="produk">
+  <div class="wrap">
+    <div class="center rv">
+      <span class="tag">Oleh-Oleh Pilihan</span>
+      <h2 class="t">Camilan Khas Batu yang Selalu Dicari</h2>
+      <p class="s">Sentuhan rasa tradisional dalam camilan kami. Bisa pesan dulu lewat Dian agar siap saat rombongan datang.</p>
+    </div>
+    <div class="prod">
+      <div class="pi rv"><img src="https://brawijayaoleholeh.com/assets/img/room/20180925052602_IMG_1917.JPG" alt="Pia Original" loading="lazy"><div><b>Pia Original</b><small>Rasa original istimewa</small></div></div>
+      <div class="pi rv"><img src="https://brawijayaoleholeh.com/assets/img/room/20180925052613_IMG_1918.JPG" alt="Pia Rasa Apel" loading="lazy"><div><b>Pia Rasa Apel</b><small>Khas Kota Batu</small></div></div>
+      <div class="pi rv"><img src="https://brawijayaoleholeh.com/assets/img/room/20180925035750_IMG_1860.JPG" alt="Pie Susu Original" loading="lazy"><div><b>Pie Susu Original</b><small>Lembut dan manis</small></div></div>
+      <div class="pi rv"><img src="https://brawijayaoleholeh.com/assets/img/room/20180925050825_IMG_1900.JPG" alt="Kripik Tempe" loading="lazy"><div><b>Kripik Tempe</b><small>Renyah, khas Malang</small></div></div>
+      <div class="pi rv"><img src="https://brawijayaoleholeh.com/assets/img/room/20180925045829_IMG_1892.JPG" alt="Kripik Klengkeng" loading="lazy"><div><b>Kripik Klengkeng</b><small>Keripik buah asli</small></div></div>
+    </div>
+    <div class="chips rv">
+      <span>🍎 Keripik apel</span><span>🥧 Pie apel</span><span>🧁 Brownies apel</span><span>🎁 Souvenir</span><span>👕 Kaos Batu</span><span>🧵 Batik eksklusif</span>
+    </div>
+  </div>
+</section>
+
+<section id="paket">
+  <div class="wrap">
+    <div class="center rv">
+      <span class="tag">Paket Rombongan</span>
+      <h2 class="t">Satu Kontak untuk Seluruh Perjalanan Anda</h2>
+      <p class="s">Harga menyesuaikan jumlah peserta dan tanggal. Kirim rencana perjalanan Anda, Dian siapkan penawaran terbaik.</p>
+    </div>
+    <div class="pk">
+      <div class="rv"><h3>Transit &amp; Belanja</h3><ul><li>Parkir bus &amp; area istirahat</li><li>Toilet dan mushola</li><li>Belanja oleh-oleh lengkap</li><li>Disambut tim Brawijaya</li></ul><a class="btn btn-wa" data-wa="Paket Transit & Belanja" href="#">Tanya Paket</a></div>
+      <div class="rv"><h3>Makan Rombongan</h3><ul><li>Resto Brawijaya / DHA Catering</li><li>Prasmanan atau nasi box</li><li>Menu bisa request</li><li>Cocok untuk bus pariwisata</li></ul><a class="btn btn-wa" data-wa="Paket Makan Rombongan" href="#">Tanya Menu</a></div>
+      <div class="rv"><h3>Wisata Batu &amp; Malang</h3><ul><li>Tiket wisata harga diskon</li><li>Wisata petik apel</li><li>Hotel &amp; villa</li><li>Atur jadwal satu hari penuh</li></ul><a class="btn btn-wa" data-wa="Paket Wisata Batu & Malang" href="#">Tanya Tiket</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="agent">
+  <div class="wrap">
+    <div class="agent rv">
+      <div>
+        <h2>Biro Travel, Tour Leader &amp; Driver: Ayo Jadi Partner Brawijaya</h2>
+        <p>Bawa rombongan Anda transit dan belanja di Brawijaya Istana Oleh-Oleh. Dian bantu semua koordinasi di lokasi.</p>
+        <ul>
+          <li>Fee belanja menarik untuk agent &amp; tour leader</li>
+          <li>Perhatian khusus untuk driver dan crew bus</li>
+          <li>Koordinasi jadwal kedatangan via WhatsApp</li>
+          <li>Bisa digabung dengan catering &amp; tiket wisata</li>
+        </ul>
+      </div>
+      <div class="box">
+        <b>Info Rate Agent</b>
+        <p>Detail fee dan ketentuan kerja sama dikirim langsung oleh Dian.</p>
+        <a class="btn btn-wa" style="width:100%;justify-content:center" data-wa="Kerja Sama Biro Travel / Agent (info fee)" href="#">Minta Info Fee</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="galeri" style="padding-top:20px">
+  <div class="wrap">
+    <div class="center rv">
+      <span class="tag">Galeri</span>
+      <h2 class="t">Suasana Brawijaya Istana Oleh-Oleh</h2>
+    </div>
+    <div class="gal rv">
+      <img class="w h" src="https://brawijayaoleholeh.com/assets/img/slide/Welcome.jpg" alt="Gedung Brawijaya Istana Oleh-Oleh" loading="lazy">
+      <img src="https://brawijayaoleholeh.com/assets/img/slide/1.jpg" alt="Area souvenir" loading="lazy">
+      <img src="https://brawijayaoleholeh.com/assets/img/slide/2.jpg" alt="Tim Brawijaya menyambut tamu" loading="lazy">
+      <img class="w" src="https://brawijayaoleholeh.com/assets/img/2.jpg" alt="Area belanja oleh-oleh" loading="lazy">
+      <img src="https://brawijayaoleholeh.com/assets/img/4.jpg" alt="Parkir bus" loading="lazy">
+      <img src="https://brawijayaoleholeh.com/assets/img/slide/3.jpg" alt="Pia Brawijaya" loading="lazy">
+      <img class="w" src="https://brawijayaoleholeh.com/assets/img/posting/bazar.jpg" alt="Event bazar di Brawijaya" loading="lazy">
+    </div>
+  </div>
+</section>
+<div class="lb" id="lb"><img alt=""></div>
+
+<section id="reservasi">
+  <div class="wrap res">
+    <div class="rv">
+      <span class="tag">Reservasi</span>
+      <h2 class="t">Reservasi Mudah, Langsung via WhatsApp</h2>
+      <p class="s">Isi data rombongan Anda. Pesan akan tersusun rapi dan terkirim ke WhatsApp Dian.</p>
+      <div class="steps">
+        <div><b>1</b>Pilih layanan dan isi form</div>
+        <div><b>2</b>Klik kirim, WhatsApp terbuka otomatis</div>
+        <div><b>3</b>Dian konfirmasi jadwal &amp; penawaran</div>
+      </div>
+      <p style="margin-top:22px"><a class="btn btn-wa" href="https://wa.me/6281333300656" target="_blank" rel="noopener">📞 0813-3330-0656</a></p>
+    </div>
+    <form id="f" class="rv">
+      <label>Nama / Instansi<input name="nama" required placeholder="Contoh: Bu Rina, SDN 1 Kediri"></label>
+      <label>Asal Kota<input name="kota" placeholder="Contoh: Surabaya"></label>
+      <label>Layanan<select name="layanan" id="layanan-sel">
+        <option>Transit Rombongan</option><option>Belanja Oleh-Oleh</option><option>Makan Rombongan / Resto Brawijaya</option><option>DHA Catering (Prasmanan / Nasi Box)</option><option>Tiket Wisata Diskon</option><option>Hotel &amp; Villa</option><option>Wisata Petik Apel</option><option>Kerja Sama Biro Travel / Agent</option>
+      </select></label>
+      <label>Tanggal Kedatangan<input type="date" name="tgl"></label>
+      <label>Jumlah Peserta<input type="number" name="pax" min="1" placeholder="Contoh: 50"></label>
+      <label>Kendaraan<select name="bus"><option>Bus besar</option><option>Bus medium</option><option>Elf / Hiace</option><option>Mobil pribadi</option></select></label>
+      <label class="full">Catatan<textarea name="cat" rows="3" placeholder="Jam tiba, kebutuhan makan, tiket wisata, dll."></textarea></label>
+      <button class="btn btn-wa full" type="submit">Kirim ke WhatsApp Dian</button>
+    </form>
+  </div>
+</section>
+
+<section id="lokasi" style="padding-top:20px">
+  <div class="wrap">
+    <div class="center rv">
+      <span class="tag">Lokasi</span>
+      <h2 class="t">Mudah Ditemukan di Jalan Utama Kota Batu</h2>
+    </div>
+    <div class="loc">
+      <div class="info rv">
+        <div><span class="ic">📍</span><div><b>Alamat</b><small>Jl. Diponegoro No. 86, Sisir, Kota Batu, Jawa Timur</small></div></div>
+        <div><span class="ic">⏰</span><div><b>Jam Buka</b><small>Setiap hari, 07.00–21.00 WIB</small></div></div>
+        <div><span class="ic">💬</span><div><b>Marketing (Dian)</b><small>WhatsApp 0813-3330-0656</small></div></div>
+        <div><span class="ic">☎️</span><div><b>Telepon Toko</b><small>(0341) 2990911</small></div></div>
+        <a class="btn btn-red" href="https://www.google.com/maps/search/?api=1&query=Brawijaya+Istana+Oleh-Oleh+Jl.+Diponegoro+86+Batu" target="_blank" rel="noopener">Buka di Google Maps</a>
+      </div>
+      <div class="map rv"><iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Peta Brawijaya Istana Oleh-Oleh" src="https://www.google.com/maps?q=Brawijaya+Istana+Oleh-Oleh,+Jl.+Diponegoro+86,+Batu&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><b>Dian Rahmawati</b> · Marketing Brawijaya Istana Oleh-Oleh<br>Jl. Diponegoro 86, Kota Wisata Batu · © <span id="yr"></span></div>
+    <div class="soc">
+      <a href="https://www.instagram.com/brawijayaoleh_oleh.dian/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="i" viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 2c-2.7 0-3 0-4.1.1C4.4 2.3 2.3 4.4 2.1 7.9 2 9 2 9.3 2 12s0 3 .1 4.1c.2 3.5 2.3 5.6 5.8 5.8 1.1.1 1.4.1 4.1.1s3 0 4.1-.1c3.5-.2 5.6-2.3 5.8-5.8.1-1.1.1-1.4.1-4.1s0-3-.1-4.1c-.2-3.5-2.3-5.6-5.8-5.8C15 2 14.7 2 12 2z"/></svg></a>
+      <a href="https://www.tiktok.com/@brawijaya_oleh2.dian" target="_blank" rel="noopener" aria-label="TikTok"><svg class="i" viewBox="0 0 24 24"><path d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-2.6-2.6c.3 0 .5 0 .8.1V9.7a5.7 5.7 0 1 0 4.9 5.7V9a7.4 7.4 0 0 0 4.3 1.4V7.3a4.3 4.3 0 0 1-3.2-1.5z"/></svg></a>
+      <a href="https://wa.me/6281333300656" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="i" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/6281333300656?text=Halo%20Mbak%20Dian%2C%20saya%20mau%20tanya%20untuk%20rombongan" target="_blank" rel="noopener" aria-label="Chat WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></a>
+
+<script>
+const WA='6281333300656';
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+$('#yr').textContent=new Date().getFullYear();
+// menu
+$('#burger').onclick=()=>$('#menu').classList.toggle('on');
+$$('#menu a').forEach(a=>a.onclick=()=>$('#menu').classList.remove('on'));
+// teks berganti
+const words=['Oleh-Oleh Khas Batu','Transit 60+ Kamar Mandi','Catering Prasmanan','Tiket Wisata Diskon','Hotel & Villa','Petik Apel'];
+let wi=0,ci=0,del=false;const rot=$('#rot');
+(function type(){const w=words[wi];rot.textContent=w.slice(0,ci);
+  if(!del&&ci<w.length){ci++;setTimeout(type,70)}
+  else if(!del){del=true;setTimeout(type,1600)}
+  else if(ci>0){ci--;setTimeout(type,35)}
+  else{del=false;wi=(wi+1)%words.length;setTimeout(type,250)}})();
+// pilih layanan -> isi form
+function pick(l){const s=$('#layanan-sel');[...s.options].forEach(o=>{if(o.text===l)s.value=o.value});$('#reservasi').scrollIntoView({behavior:'smooth'});setTimeout(()=>$('#f [name=nama]').focus({preventScroll:true}),700)}
+$$('.svc').forEach(c=>c.onclick=()=>pick(c.dataset.l));
+$$('[data-pick]').forEach(b=>b.onclick=e=>{e.preventDefault();pick(b.dataset.pick)});
+// tombol paket langsung ke WA
+$$('[data-wa]').forEach(b=>{b.href='https://wa.me/'+WA+'?text='+encodeURIComponent('Halo Mbak Dian, saya mau tanya: '+b.dataset.wa);b.target='_blank';b.rel='noopener'});
+// form -> WA
+$('#f').onsubmit=e=>{e.preventDefault();const d=Object.fromEntries(new FormData(e.target));
+  const t=`Halo Mbak Dian, saya mau reservasi di Brawijaya Istana Oleh-Oleh:%0A`+
+  [['Nama/Instansi',d.nama],['Asal kota',d.kota],['Layanan',d.layanan],['Tanggal',d.tgl],['Jumlah peserta',d.pax],['Kendaraan',d.bus],['Catatan',d.cat]]
+  .filter(x=>x[1]).map(x=>`• ${x[0]}: ${encodeURIComponent(x[1])}`).join('%0A');
+  window.open(`https://wa.me/${WA}?text=${t}`,'_blank')};
+// animasi muncul
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+$$('.rv').forEach(el=>io.observe(el));
+// lightbox
+$$('.gal img').forEach(i=>i.onclick=()=>{$('#lb img').src=i.src;$('#lb').classList.add('on')});
+$('#lb').onclick=()=>$('#lb').classList.remove('on');
+</script>
+</body>
+</html>
