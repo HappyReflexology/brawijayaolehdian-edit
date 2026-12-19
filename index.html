@@ -7,7 +7,7 @@
 <meta name="description" content="Partner rombongan wisata di Kota Batu: transit nyaman 60+ kamar mandi, parkir bus luas, oleh-oleh khas Batu & Malang, catering prasmanan & nasi box, tiket wisata diskon, hotel & villa, petik apel. Hubungi Dian 0813-3330-0656.">
 <meta property="og:title" content="Brawijaya Istana Oleh-Oleh · Marketing Dian">
 <meta property="og:description" content="Transit rombongan, oleh-oleh, catering, tiket wisata diskon di Kota Batu. Reservasi via WhatsApp.">
-<meta property="og:image" content="https://brawijayaoleholeh.com/assets/img/slide/Welcome.jpg">
+<meta property="og:image" content="https://happyreflexology.github.io/brawijayaoleh_oleh.dian/img/parkir-bus-siang.jpg">
 <meta name="theme-color" content="#1d3a8a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -54,7 +54,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:7
 
 /* HERO */
 header{position:relative;min-height:100vh;display:flex;align-items:center;padding:110px 0 70px;color:#fff;
-  background:linear-gradient(120deg,rgba(19,42,102,.94) 0%,rgba(29,58,138,.82) 55%,rgba(214,40,40,.55) 100%),url('https://brawijayaoleholeh.com/assets/img/slide/Welcome.jpg') center/cover}
+  background:linear-gradient(120deg,rgba(19,42,102,.94) 0%,rgba(29,58,138,.82) 55%,rgba(214,40,40,.55) 100%),url('img/parkir-bus-siang.jpg') center/cover}
 .hero{display:grid;grid-template-columns:1.25fr .85fr;gap:50px;align-items:center}
 .pill{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:7px 16px;border-radius:99px;font-size:.8rem;margin-bottom:20px}
 .pill i{width:8px;height:8px;border-radius:50%;background:var(--gold);animation:pulse 1.6s infinite}
@@ -139,7 +139,7 @@ header p.lead{opacity:.92;max-width:560px;margin-bottom:28px}
 .agent .box p{font-size:.85rem;color:var(--muted);margin-bottom:16px}
 
 /* GALERI */
-.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:200px;gap:14px;margin-top:40px}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;grid-auto-flow:dense;gap:14px;margin-top:40px}
 .gal img{width:100%;height:100%;object-fit:cover;border-radius:14px;cursor:zoom-in;transition:.3s}
 .gal img:hover{filter:brightness(1.08);transform:scale(1.02)}
 .gal .w{grid-column:span 2}.gal .h{grid-row:span 2}
@@ -169,6 +169,21 @@ form .btn{justify-content:center}
 .map{border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);min-height:360px}
 .map iframe{width:100%;height:100%;min-height:360px;border:0}
 
+.stack img:first-child{width:100%;aspect-ratio:16/9;object-fit:cover}
+.stack img:nth-child(2){aspect-ratio:9/12;object-fit:cover;width:40%!important}
+/* VIDEO */
+#video{background:#0e1d47;color:#fff}
+#video h2.t{color:#fff}#video p.s{color:rgba(255,255,255,.78)}
+#video .tag{background:rgba(255,255,255,.12);color:var(--gold)}#video .tag::before{background:var(--gold)}
+.reels{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:18px;margin-top:40px}
+.reel{background:#132a66;border-radius:18px;overflow:hidden;box-shadow:0 12px 30px rgba(0,0,0,.35)}
+.reel video{width:100%;aspect-ratio:9/16;object-fit:cover;display:block;background:#000}
+.reel div{padding:12px 14px}
+.reel b{display:block;font-size:.92rem;color:#fff}
+.reel small{color:rgba(255,255,255,.7);font-size:.78rem}
+.cat{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.cat img{border-radius:16px;aspect-ratio:3/4;object-fit:cover;width:100%;box-shadow:var(--sh)}
+@media(max-width:700px){.reels{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:62%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}.reel{scroll-snap-align:start}}
 footer{background:#0e1d47;color:rgba(255,255,255,.8);padding:40px 0 90px;font-size:.88rem}
 footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
 footer b{color:#fff}
@@ -213,7 +228,8 @@ footer b{color:#fff}
       <a href="#layanan">Layanan</a>
       <a href="#transit">Transit</a>
       <a href="#produk">Oleh-Oleh</a>
-      <a href="#paket">Paket</a>
+      <a href="#resto">Resto</a>
+      <a href="#video">Video</a>
       <a href="#galeri">Galeri</a>
       <a href="#lokasi">Lokasi</a>
       <a href="#reservasi" class="btn btn-red">Reservasi</a>
@@ -258,8 +274,8 @@ footer b{color:#fff}
 <section id="tentang">
   <div class="wrap about">
     <div class="stack rv">
-      <img src="https://brawijayaoleholeh.com/assets/img/2.jpg" alt="Area belanja Brawijaya Istana Oleh-Oleh" loading="lazy">
-      <img src="https://brawijayaoleholeh.com/assets/img/slide/3.jpg" alt="Pia Brawijaya Istimewa" loading="lazy">
+      <img src="img/area-belanja-luas.jpg" alt="Rombongan belanja di Brawijaya Istana Oleh-Oleh" loading="lazy">
+      <img src="img/area-belanja-atas.jpg" alt="Area oleh-oleh dilihat dari lantai atas" loading="lazy">
     </div>
     <div class="rv">
       <span class="tag">Kenalan dengan Brawijaya</span>
@@ -270,6 +286,8 @@ footer b{color:#fff}
         <div><b>👕 Kaos &amp; batik</b>Galeri batik dengan motif eksklusif</div>
         <div><b>🕌 Dua mushola</b>Bersih dan nyaman untuk rombongan</div>
         <div><b>🍽️ Resto luas</b>Muat rombongan besar sekaligus</div>
+        <div><b>🛗 Eskalator</b>Naik-turun lantai lebih mudah</div>
+        <div><b>🍰 Welcome snack</b>Jajan pasar &amp; minuman, tanya Dian</div>
       </div>
     </div>
   </div>
@@ -304,12 +322,13 @@ footer b{color:#fff}
       <div class="list">
         <div><span class="n">🅿️</span><div><b>Parkir bus luas</b><br><small>Bus besar, medium, dan elf bisa masuk</small></div></div>
         <div><span class="n">🚻</span><div><b>60+ kamar mandi bersih</b><br><small>Antre singkat walau rombongan banyak</small></div></div>
+        <div><span class="n">🛗</span><div><b>Eskalator antar lantai</b><br><small>Nyaman untuk orang tua dan anak-anak</small></div></div>
         <div><span class="n">🕌</span><div><b>Dua mushola</b><br><small>Nyaman untuk sholat berjamaah</small></div></div>
         <div><span class="n">⏰</span><div><b>Buka setiap hari 07.00–21.00 WIB</b><br><small>Konfirmasi dulu ke Dian agar disambut</small></div></div>
       </div>
       <a class="btn btn-red" href="#reservasi" data-pick="Transit Rombongan">Booking Transit</a>
     </div>
-    <img class="rv" src="https://brawijayaoleholeh.com/assets/img/4.jpg" alt="Parkir bus rombongan di Brawijaya Istana Oleh-Oleh" loading="lazy">
+    <img class="rv" src="img/parkir-bus-deret.jpg" alt="Deretan bus pariwisata parkir di Brawijaya Istana Oleh-Oleh" loading="lazy">
   </div>
 </section>
 
@@ -341,8 +360,46 @@ footer b{color:#fff}
     </div>
     <div class="pk">
       <div class="rv"><h3>Transit &amp; Belanja</h3><ul><li>Parkir bus &amp; area istirahat</li><li>Toilet dan mushola</li><li>Belanja oleh-oleh lengkap</li><li>Disambut tim Brawijaya</li></ul><a class="btn btn-wa" data-wa="Paket Transit & Belanja" href="#">Tanya Paket</a></div>
-      <div class="rv"><h3>Makan Rombongan</h3><ul><li>Resto Brawijaya / DHA Catering</li><li>Prasmanan atau nasi box</li><li>Menu bisa request</li><li>Cocok untuk bus pariwisata</li></ul><a class="btn btn-wa" data-wa="Paket Makan Rombongan" href="#">Tanya Menu</a></div>
+      <div class="rv"><h3>Makan Rombongan</h3><ul><li>Resto Brawijaya / DHA Catering</li><li>Prasmanan atau nasi box</li><li>Dinner bakso, prasmanan &amp; welcome snack</li><li>Menu bisa request</li><li>Cocok untuk bus pariwisata</li></ul><a class="btn btn-wa" data-wa="Paket Makan Rombongan" href="#">Tanya Menu</a></div>
       <div class="rv"><h3>Wisata Batu &amp; Malang</h3><ul><li>Tiket wisata harga diskon</li><li>Wisata petik apel</li><li>Hotel &amp; villa</li><li>Atur jadwal satu hari penuh</li></ul><a class="btn btn-wa" data-wa="Paket Wisata Batu & Malang" href="#">Tanya Tiket</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="resto">
+  <div class="wrap transit">
+    <div class="rv">
+      <span class="tag">Resto Brawijaya &amp; DHA Catering</span>
+      <h2 class="t">Makan Rombongan Siap, Tinggal Datang</h2>
+      <p class="s">Prasmanan di resto luas, dinner bakso, nasi box, sampai welcome snack jajan pasar dan kopi hangat. Rombongan duduk bareng, makan nyaman, lalu lanjut belanja.</p>
+      <div class="cat">
+        <img src="img/jajan-pasar.jpg" alt="Jajan pasar welcome snack" loading="lazy">
+        <img src="video/prasmanan-resto.jpg" alt="Prasmanan Resto Brawijaya" loading="lazy">
+        <img src="img/kopi-hangat.jpg" alt="Kopi hangat untuk tamu" loading="lazy">
+      </div>
+      <p style="margin-top:24px"><a class="btn btn-red" href="#reservasi" data-pick="DHA Catering (Prasmanan / Nasi Box)">Pesan Makan Rombongan</a></p>
+    </div>
+    <div class="rv"><div class="reel" style="max-width:340px;margin:auto"><video src="video/dinner-bakso-dha.mp4" poster="video/dinner-bakso-dha.jpg" controls playsinline preload="none"></video><div><b>Dinner Bakso · DHA Catering</b><small>Prasmanan malam untuk rombongan</small></div></div></div>
+  </div>
+</section>
+
+<section id="video">
+  <div class="wrap">
+    <div class="center rv">
+      <span class="tag">Video Dokumentasi</span>
+      <h2 class="t">Lihat Langsung Suasana Brawijaya</h2>
+      <p class="s">Rekaman asli dari lokasi: parkir bus, eskalator, resto, dan sajian untuk rombongan. Klik video untuk memutar.</p>
+    </div>
+    <div class="reels">
+      <div class="reel rv"><video src="video/parkir-bus-malam.mp4" poster="video/parkir-bus-malam.jpg" controls playsinline preload="none"></video><div><b>Parkir Bus Malam Hari</b><small>Puluhan bus tetap tertata</small></div></div>
+      <div class="reel rv"><video src="video/eskalator-rombongan.mp4" poster="video/eskalator-rombongan.jpg" controls playsinline preload="none"></video><div><b>Eskalator Rombongan</b><small>Naik-turun lantai dengan mudah</small></div></div>
+      <div class="reel rv"><video src="video/eskalator.mp4" poster="video/eskalator.jpg" controls playsinline preload="none"></video><div><b>Eskalator Antar Lantai</b><small>Fasilitas gedung Brawijaya</small></div></div>
+      <div class="reel rv"><video src="video/prasmanan-resto.mp4" poster="video/prasmanan-resto.jpg" controls playsinline preload="none"></video><div><b>Prasmanan Resto</b><small>Menu lengkap untuk rombongan</small></div></div>
+      <div class="reel rv"><video src="video/makan-rombongan.mp4" poster="video/makan-rombongan.jpg" controls playsinline preload="none"></video><div><b>Makan Rombongan</b><small>Resto luas, muat banyak bus</small></div></div>
+      <div class="reel rv"><video src="video/suasana-resto.mp4" poster="video/suasana-resto.jpg" controls playsinline preload="none"></video><div><b>Suasana Resto Brawijaya</b><small>Ramai tapi tetap nyaman</small></div></div>
+      <div class="reel rv"><video src="video/dinner-bakso-dha.mp4" poster="video/dinner-bakso-dha.jpg" controls playsinline preload="none"></video><div><b>Dinner Bakso DHA Catering</b><small>Menu makan malam rombongan</small></div></div>
+      <div class="reel rv"><video src="video/welcome-snack.mp4" poster="video/welcome-snack.jpg" controls playsinline preload="none"></video><div><b>Welcome Snack</b><small>Es buah &amp; jajan pasar</small></div></div>
+      <div class="reel rv"><video src="video/kue-jajan.mp4" poster="video/kue-jajan.jpg" controls playsinline preload="none"></video><div><b>Kue &amp; Jajan</b><small>Sajian manis penyambut tamu</small></div></div>
     </div>
   </div>
 </section>
@@ -376,13 +433,15 @@ footer b{color:#fff}
       <h2 class="t">Suasana Brawijaya Istana Oleh-Oleh</h2>
     </div>
     <div class="gal rv">
-      <img class="w h" src="https://brawijayaoleholeh.com/assets/img/slide/Welcome.jpg" alt="Gedung Brawijaya Istana Oleh-Oleh" loading="lazy">
-      <img src="https://brawijayaoleholeh.com/assets/img/slide/1.jpg" alt="Area souvenir" loading="lazy">
-      <img src="https://brawijayaoleholeh.com/assets/img/slide/2.jpg" alt="Tim Brawijaya menyambut tamu" loading="lazy">
-      <img class="w" src="https://brawijayaoleholeh.com/assets/img/2.jpg" alt="Area belanja oleh-oleh" loading="lazy">
-      <img src="https://brawijayaoleholeh.com/assets/img/4.jpg" alt="Parkir bus" loading="lazy">
-      <img src="https://brawijayaoleholeh.com/assets/img/slide/3.jpg" alt="Pia Brawijaya" loading="lazy">
-      <img class="w" src="https://brawijayaoleholeh.com/assets/img/posting/bazar.jpg" alt="Event bazar di Brawijaya" loading="lazy">
+      <img class="w h" src="img/parkir-bus-siang.jpg" alt="Bus pariwisata parkir di Brawijaya" loading="lazy">
+      <img class="h" src="img/tamu-tour-leader-1.jpg" alt="Tour leader dengan box oleh-oleh Brawijaya" loading="lazy">
+      <img class="h" src="img/area-belanja-atas.jpg" alt="Area belanja oleh-oleh" loading="lazy">
+      <img class="h" src="img/tamu-rombongan-2.jpg" alt="Tamu rombongan dengan box oleh-oleh" loading="lazy">
+      <img class="w" src="img/area-belanja-luas.jpg" alt="Rombongan memilih oleh-oleh" loading="lazy">
+      <img class="h" src="img/parkir-bus-malam.jpg" alt="Parkir bus malam hari" loading="lazy">
+      <img class="h" src="img/tamu-rombongan-3.jpg" alt="Foto bersama di ikon Brawijaya" loading="lazy">
+      <img class="h" src="img/jajan-pasar.jpg" alt="Welcome snack jajan pasar" loading="lazy">
+      <img class="w" src="https://brawijayaoleholeh.com/assets/img/slide/Welcome.jpg" alt="Gedung Brawijaya Istana Oleh-Oleh" loading="lazy">
     </div>
   </div>
 </section>
@@ -475,6 +534,8 @@ $('#f').onsubmit=e=>{e.preventDefault();const d=Object.fromEntries(new FormData(
   [['Nama/Instansi',d.nama],['Asal kota',d.kota],['Layanan',d.layanan],['Tanggal',d.tgl],['Jumlah peserta',d.pax],['Kendaraan',d.bus],['Catatan',d.cat]]
   .filter(x=>x[1]).map(x=>`• ${x[0]}: ${encodeURIComponent(x[1])}`).join('%0A');
   window.open(`https://wa.me/${WA}?text=${t}`,'_blank')};
+// satu video diputar sekaligus
+$$('video').forEach(v=>v.addEventListener('play',()=>$$('video').forEach(o=>{if(o!==v)o.pause()})));
 // animasi muncul
 const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
 $$('.rv').forEach(el=>io.observe(el));
