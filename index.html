@@ -46,7 +46,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:7
 .brand .av{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--navy),var(--red));color:#fff;display:grid;place-items:center;font-weight:800;border:2px solid var(--gold)}
 .brand b{display:block;color:var(--navy-d);font-size:1rem;line-height:1.1}
 .brand small{color:var(--red);font-size:.72rem;font-weight:500}
-.menu{display:flex;gap:22px;align-items:center;font-size:.9rem;font-weight:500}
+.menu{display:flex;gap:20px;align-items:center;font-size:.9rem;font-weight:500;white-space:nowrap}
 .menu a:not(.btn):hover{color:var(--red)}
 .menu .btn{padding:10px 20px}
 .burger{display:none;background:none;border:0;cursor:pointer;width:42px;height:42px}
@@ -199,6 +199,11 @@ footer b{color:#fff}
 .rv{opacity:0;transform:translateY(30px);transition:.7s ease}
 .rv.in{opacity:1;transform:none}
 
+@media(max-width:1180px){
+  .menu{position:fixed;top:70px;left:0;right:0;background:#fff;flex-direction:column;padding:20px;gap:16px;box-shadow:0 10px 20px rgba(0,0,0,.08);transform:translateY(-130%);transition:.35s}
+  .menu.on{transform:none}
+  .burger{display:block}
+}
 @media(max-width:900px){
   .menu{position:fixed;top:70px;left:0;right:0;background:#fff;flex-direction:column;padding:20px;gap:16px;box-shadow:0 10px 20px rgba(0,0,0,.08);transform:translateY(-130%);transition:.35s}
   .menu.on{transform:none}
